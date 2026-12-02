@@ -1,0 +1,12 @@
+{
+  "name": "@grv/example-starter-node",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@grv/adapter-node": "workspace:*",
+    "@grv/core": "workspace:*"
+  }
+}

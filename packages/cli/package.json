@@ -1,0 +1,21 @@
+{
+  "name": "@grv/cli",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "grv": "./dist/bin.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@grv/core": "workspace:*",
+    "@grv/orm": "workspace:*",
+    "@grv/react": "workspace:*"
+  }
+}
